@@ -1,0 +1,8 @@
+{
+  "name": "spc-consulta-api",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "playwright-core": "1.56.1"
+  }
+}
